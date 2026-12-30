@@ -23,7 +23,7 @@ Select "Set Service Order" in the menu that comes up, and drag WiFi to the first
 Windows, by default, will route traffic over the Ethernet connection because wired connections are listed as faster than wifi.  Normal home or gaming routers advertize themselves as gateways to the world even when they are not connected to the Internet. The trick is to make Windows forget about this route, so it uses the WiFi instead
 
 1. Click on the Start menu and type `cmd`At the right, you will pick the option `Run as Administrator`
-   ![OPEIQnL0mB](https://owlcms.github.io/owlcms4-prerelease/img/HotSpot/OPEIQnL0mB.png)
+   ![OPEIQnL0mB](https://owlcms.github.io/prereleases/img/HotSpot/OPEIQnL0mB.png)
 
 2. Type the following command 
 
