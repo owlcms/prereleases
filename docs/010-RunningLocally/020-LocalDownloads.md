@@ -8,5 +8,5 @@ The installation details vary slightly by platform.  See the links just below. A
 
 ### Release Notes
 
-Release Notes: [Release Notes](https://github.com/owlcms/prereleases/releases/tag/70.0.0-rc05)
+Release Notes: [Release Notes](https://github.com/owlcms/prereleases/releases/tag/70.0.0-rc06)
 
